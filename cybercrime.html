@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of Cyber Crimes - Cyber Awareness Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">🔒 CyberSafe</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cybercrime.html" class="active">Cyber Crimes</a></li>
+                <li><a href="scam-demo.html">Scam Demo</a></li>
+                <li><a href="tips.html">Safety Tips</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="report.html">Report</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section style="padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <div class="alert-badge">⚠️ Know Your Enemy</div>
+            <h1 class="section-title" style="margin-top: 1rem;">Types of Cyber Crimes</h1>
+            <p style="font-size: 1.2rem; color: rgba(234, 234, 234, 0.7); max-width: 800px; margin: 0 auto;">
+                Understanding different types of cyber crimes is the first step in protecting yourself. Here are the
+                most common threats you need to know about.
+            </p>
+        </div>
+    </section>
+
+    <!-- Cyber Crimes Grid -->
+    <section>
+        <div class="container">
+            <div class="crime-grid">
+                <!-- Phishing -->
+                <div class="crime-card">
+                    <div class="crime-icon">🎣</div>
+                    <h3>Phishing</h3>
+                    <p><strong>What it is:</strong> Fraudulent emails or messages pretending to be from legitimate
+                        organizations to steal your personal information.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Your bank account will be blocked. Click
+                        here to verify KYC details immediately."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Urgent language,
+                        suspicious links, grammatical errors, unexpected attachments.</p>
+                </div>
+
+                <!-- OTP Scam -->
+                <div class="crime-card">
+                    <div class="crime-icon">🔢</div>
+                    <h3>OTP Fraud</h3>
+                    <p><strong>What it is:</strong> Scammers call pretending to be bank officials and ask for your OTP
+                        (One-Time Password) to "verify" your account.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Sir, I'm calling from your bank. For
+                        security verification, please share the OTP you just received."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Anyone asking for
+                        OTP, urgent account verification calls, pressure tactics.</p>
+                </div>
+
+                <!-- Cyber Bullying -->
+                <div class="crime-card">
+                    <div class="crime-icon">😢</div>
+                    <h3>Cyber Bullying</h3>
+                    <p><strong>What it is:</strong> Using digital platforms to harass, threaten, or humiliate someone
+                        repeatedly.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> Posting embarrassing photos, sending
+                        threatening messages, spreading rumors online, harassment in comment sections.</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Persistent
+                        harassment, threats, unwanted contact, public shaming.</p>
+                </div>
+
+                <!-- Identity Theft -->
+                <div class="crime-card">
+                    <div class="crime-icon">🎭</div>
+                    <h3>Identity Theft</h3>
+                    <p><strong>What it is:</strong> Someone steals your personal information to impersonate you or
+                        commit fraud in your name.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> Creating fake social media profiles using
+                        your photos, taking loans in your name, making unauthorized purchases.</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Unknown accounts in
+                        your name, unauthorized transactions, duplicate profiles.</p>
+                </div>
+
+                <!-- Fake Profiles -->
+                <div class="crime-card">
+                    <div class="crime-icon">👤</div>
+                    <h3>Fake Social Profiles</h3>
+                    <p><strong>What it is:</strong> Scammers create fake profiles to befriend victims, gain trust, and
+                        eventually defraud them.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> Romance scams, fake job offers, investment
+                        fraud through social media connections.</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Too-good-to-be-true
+                        offers, quick romance, requests for money, limited profile information.</p>
+                </div>
+
+                <!-- Ransomware -->
+                <div class="crime-card">
+                    <div class="crime-icon">🔒</div>
+                    <h3>Ransomware</h3>
+                    <p><strong>What it is:</strong> Malicious software that locks your files and demands payment to
+                        unlock them.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Your files are encrypted. Pay ₹50,000 in
+                        Bitcoin within 48 hours or lose everything forever."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Suspicious
+                        downloads, email attachments from unknown senders, unverified software.</p>
+                </div>
+
+                <!-- Online Shopping Fraud -->
+                <div class="crime-card">
+                    <div class="crime-icon">🛒</div>
+                    <h3>Online Shopping Fraud</h3>
+                    <p><strong>What it is:</strong> Fake websites or sellers that take your money but never deliver
+                        products.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> Unbelievably low prices, websites that
+                        disappear after payment, counterfeit products.</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Too cheap prices, no
+                        customer reviews, insecure payment methods, no contact information.</p>
+                </div>
+
+                <!-- Tech Support Scam -->
+                <div class="crime-card">
+                    <div class="crime-icon">💻</div>
+                    <h3>Tech Support Scam</h3>
+                    <p><strong>What it is:</strong> Fake tech support calls claiming your computer has a virus and
+                        offering to fix it for a fee.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Ma'am, this is Microsoft. Your computer is
+                        infected. Allow us remote access to fix it."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Unsolicited tech
+                        support calls, requests for remote access, urgent virus warnings.</p>
+                </div>
+
+                <!-- UPI/Payment Fraud -->
+                <div class="crime-card">
+                    <div class="crime-icon">💳</div>
+                    <h3>UPI/Payment Fraud</h3>
+                    <p><strong>What it is:</strong> Scammers trick you into sending money through UPI by creating fake
+                        payment requests or QR codes.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Scan this QR code to receive money"
+                        (actually sends money instead), fake refund requests.</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Receiving QR codes
+                        to "receive" money, strangers asking for UPI payments, fake refund processes.</p>
+                </div>
+
+                <!-- Job Offer Fraud -->
+                <div class="crime-card">
+                    <div class="crime-icon">💼</div>
+                    <h3>Fake Job Offers</h3>
+                    <p><strong>What it is:</strong> Fraudulent job offers that ask for upfront payments for "processing
+                        fees" or "training."</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Congratulations! You're selected. Pay ₹5,000
+                        registration fee to start your high-paying job."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Upfront payment
+                        demands, too-good salary offers, no proper interview process, vague job descriptions.</p>
+                </div>
+
+                <!-- Lottery/Prize Scam -->
+                <div class="crime-card">
+                    <div class="crime-icon">🎰</div>
+                    <h3>Lottery/Prize Scams</h3>
+                    <p><strong>What it is:</strong> Messages claiming you've won a lottery or prize you never entered,
+                        asking for fees to claim it.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "Congratulations! You won ₹25 lakhs in KBC
+                        lottery. Pay ₹10,000 processing fee to claim."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Winning contests you
+                        never entered, payment to receive prize, grammatical errors in messages.</p>
+                </div>
+
+                <!-- Sextortion -->
+                <div class="crime-card">
+                    <div class="crime-icon">📹</div>
+                    <h3>Sextortion</h3>
+                    <p><strong>What it is:</strong> Blackmail involving threats to share intimate images or videos
+                        unless payment is made.</p>
+                    <p style="margin-top: 1rem;"><strong>Example:</strong> "I have your compromising photos. Pay ₹50,000
+                        or I'll send them to your family and colleagues."</p>
+                    <p style="margin-top: 1rem; color: var(--warning);"><strong>Red Flags:</strong> Threats to expose
+                        personal content, blackmail demands, pressure for immediate payment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Tips -->
+    <section style="background: rgba(10, 14, 39, 0.6); padding: 4rem 0; margin-top: 3rem;">
+        <div class="container">
+            <h2 class="section-title">How to Protect Yourself</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🧠</div>
+                    <div>
+                        <h4>Stay Informed</h4>
+                        <p>Knowledge is power. Understanding these crimes helps you spot them before becoming a victim.
+                        </p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🤔</div>
+                    <div>
+                        <h4>Question Everything</h4>
+                        <p>If something seems too good to be true or creates urgency, pause and verify independently.
+                        </p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔍</div>
+                    <div>
+                        <h4>Verify Sources</h4>
+                        <p>Always verify the sender's identity through official channels, not the contact info they
+                            provide.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚫</div>
+                    <div>
+                        <h4>Never Share OTP</h4>
+                        <p>OTP is like your digital signature. Never share it with anyone, including "bank officials."
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="scam-demo.html" class="btn btn-primary">Try Our Scam Simulator</a>
+                <a href="tips.html" class="btn btn-secondary" style="margin-left: 1rem;">Get More Safety Tips</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>🔒 Cyber Awareness Portal - Protecting Digital India</p>
+            <p style="margin-top: 0.5rem;">Emergency Helpline: <strong style="color: var(--warning);">1930</strong> |
+                Report Online: <a href="https://cybercrime.gov.in" target="_blank"
+                    style="color: var(--secondary);">cybercrime.gov.in</a></p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">This is an educational project. Stay vigilant, stay safe.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

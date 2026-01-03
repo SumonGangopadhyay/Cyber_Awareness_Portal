@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Awareness Quiz - Cyber Awareness Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">🔒 CyberSafe</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cybercrime.html">Cyber Crimes</a></li>
+                <li><a href="scam-demo.html">Scam Demo</a></li>
+                <li><a href="tips.html">Safety Tips</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+                <li><a href="report.html">Report</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section style="padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <div class="alert-badge">🧠 Test Yourself</div>
+            <h1 class="section-title" style="margin-top: 1rem;">Cyber Awareness Quiz</h1>
+            <p style="font-size: 1.2rem; color: rgba(234, 234, 234, 0.7); max-width: 800px; margin: 0 auto;">
+                Test your knowledge of cyber security. Answer these questions to see how cyber-aware you are!
+            </p>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section>
+        <div class="container">
+            <div class="quiz-container">
+                <div id="quizContent">
+                    <!-- Question 1 -->
+                    <div class="question active" data-question="1">
+                        <h3>Question 1 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            Should you share your OTP (One-Time Password) with bank officials over the phone?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(1, 0, false)">
+                                A) Yes, if they sound professional
+                            </div>
+                            <div class="option" onclick="selectOption(1, 1, false)">
+                                B) Yes, but only for verification
+                            </div>
+                            <div class="option" onclick="selectOption(1, 2, true)">
+                                C) No, never share OTP with anyone
+                            </div>
+                            <div class="option" onclick="selectOption(1, 3, false)">
+                                D) Only if they know my account number
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="question" data-question="2">
+                        <h3>Question 2 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            What does "https://" at the beginning of a website URL indicate?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(2, 0, false)">
+                                A) The website is popular
+                            </div>
+                            <div class="option" onclick="selectOption(2, 1, true)">
+                                B) The connection is encrypted and secure
+                            </div>
+                            <div class="option" onclick="selectOption(2, 2, false)">
+                                C) The website is government-approved
+                            </div>
+                            <div class="option" onclick="selectOption(2, 3, false)">
+                                D) It doesn't mean anything important
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="question" data-question="3">
+                        <h3>Question 3 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            What is phishing?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(3, 0, false)">
+                                A) A type of computer virus
+                            </div>
+                            <div class="option" onclick="selectOption(3, 1, true)">
+                                B) Fraudulent attempt to obtain sensitive information
+                            </div>
+                            <div class="option" onclick="selectOption(3, 2, false)">
+                                C) A method to speed up internet
+                            </div>
+                            <div class="option" onclick="selectOption(3, 3, false)">
+                                D) Legitimate email marketing
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="question" data-question="4">
+                        <h3>Question 4 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            Which of these is the strongest password?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(4, 0, false)">
+                                A) password123
+                            </div>
+                            <div class="option" onclick="selectOption(4, 1, false)">
+                                B) MyName2000
+                            </div>
+                            <div class="option" onclick="selectOption(4, 2, true)">
+                                C) Tr@v3l#S4f3!2024
+                            </div>
+                            <div class="option" onclick="selectOption(4, 3, false)">
+                                D) 12345678
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="question" data-question="5">
+                        <h3>Question 5 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            You receive a message saying you won a lottery you never entered. What should you do?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(5, 0, false)">
+                                A) Reply immediately to claim the prize
+                            </div>
+                            <div class="option" onclick="selectOption(5, 1, false)">
+                                B) Send the processing fee they're asking for
+                            </div>
+                            <div class="option" onclick="selectOption(5, 2, true)">
+                                C) Delete it - it's definitely a scam
+                            </div>
+                            <div class="option" onclick="selectOption(5, 3, false)">
+                                D) Share it with friends to check
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="question" data-question="6">
+                        <h3>Question 6 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            What is two-factor authentication (2FA)?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(6, 0, false)">
+                                A) Using two passwords
+                            </div>
+                            <div class="option" onclick="selectOption(6, 1, true)">
+                                B) An extra security layer requiring two forms of verification
+                            </div>
+                            <div class="option" onclick="selectOption(6, 2, false)">
+                                C) Logging in from two devices
+                            </div>
+                            <div class="option" onclick="selectOption(6, 3, false)">
+                                D) A type of antivirus software
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 7 -->
+                    <div class="question" data-question="7">
+                        <h3>Question 7 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            Is it safe to use public WiFi for online banking?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(7, 0, false)">
+                                A) Yes, it's completely safe
+                            </div>
+                            <div class="option" onclick="selectOption(7, 1, true)">
+                                B) No, public WiFi is not secure for sensitive transactions
+                            </div>
+                            <div class="option" onclick="selectOption(7, 2, false)">
+                                C) Yes, if the connection is fast
+                            </div>
+                            <div class="option" onclick="selectOption(7, 3, false)">
+                                D) Only in coffee shops
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 8 -->
+                    <div class="question" data-question="8">
+                        <h3>Question 8 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            What is the National Cyber Crime Reporting Portal helpline number in India?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(8, 0, false)">
+                                A) 100
+                            </div>
+                            <div class="option" onclick="selectOption(8, 1, false)">
+                                B) 1091
+                            </div>
+                            <div class="option" onclick="selectOption(8, 2, true)">
+                                C) 1930
+                            </div>
+                            <div class="option" onclick="selectOption(8, 3, false)">
+                                D) 1800-XXX-XXXX
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 9 -->
+                    <div class="question" data-question="9">
+                        <h3>Question 9 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            Someone sends you a QR code on WhatsApp saying "scan this to receive money." What should you
+                            do?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(9, 0, false)">
+                                A) Scan it immediately to receive money
+                            </div>
+                            <div class="option" onclick="selectOption(9, 1, true)">
+                                B) Don't scan - QR codes are used to SEND money, not receive
+                            </div>
+                            <div class="option" onclick="selectOption(9, 2, false)">
+                                C) Ask them to send it again
+                            </div>
+                            <div class="option" onclick="selectOption(9, 3, false)">
+                                D) Scan it but don't enter PIN
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 10 -->
+                    <div class="question" data-question="10">
+                        <h3>Question 10 of 10</h3>
+                        <p style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--light);">
+                            What should you do if you suspect you've been a victim of cyber crime?
+                        </p>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(10, 0, false)">
+                                A) Do nothing and hope it goes away
+                            </div>
+                            <div class="option" onclick="selectOption(10, 1, false)">
+                                B) Only tell your friends
+                            </div>
+                            <div class="option" onclick="selectOption(10, 2, true)">
+                                C) Report it immediately to authorities and your bank
+                            </div>
+                            <div class="option" onclick="selectOption(10, 3, false)">
+                                D) Pay any ransom demanded
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="quiz-nav">
+                    <button class="btn btn-secondary" id="prevBtn" onclick="previousQuestion()" style="display: none;">
+                        ← Previous
+                    </button>
+                    <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" style="display: none;">
+                        Next →
+                    </button>
+                    <button class="btn btn-primary" id="submitBtn" onclick="submitQuiz()" style="display: none;">
+                        Submit Quiz
+                    </button>
+                </div>
+
+                <!-- Score Display -->
+                <div class="score-display" id="scoreDisplay">
+                    <h2>Quiz Complete! 🎉</h2>
+                    <div class="score-number" id="scoreNumber">0/10</div>
+                    <p id="scoreMessage" style="font-size: 1.3rem; margin: 2rem 0; color: rgba(234, 234, 234, 0.8);">
+                    </p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                        <button class="btn btn-primary" onclick="restartQuiz()">Retake Quiz</button>
+                        <a href="tips.html" class="btn btn-secondary">Learn More Tips</a>
+                        <a href="index.html" class="btn btn-secondary">Go Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>🔒 Cyber Awareness Portal - Protecting Digital India</p>
+            <p style="margin-top: 0.5rem;">Emergency Helpline: <strong style="color: var(--warning);">1930</strong> |
+                Report Online: <a href="https://cybercrime.gov.in" target="_blank"
+                    style="color: var(--secondary);">cybercrime.gov.in</a></p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">This is an educational project. Stay vigilant, stay safe.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+    let currentQuestion = 1;
+    let score = 0;
+    let answers = {};
+
+    function selectOption(questionNum, optionIndex, isCorrect) {
+        const question = document.querySelector(`[data-question="${questionNum}"]`);
+        const options = question.querySelectorAll('.option');
+
+        // Reset all options
+        options.forEach(opt => {
+            opt.classList.remove('selected', 'correct', 'wrong');
+            opt.style.pointerEvents = 'none'; // prevent re-click
+        });
+
+        // Mark selected option
+        const selectedOption = options[optionIndex];
+        selectedOption.classList.add('selected');
+
+        if (isCorrect) {
+            selectedOption.classList.add('correct');
+        } else {
+            selectedOption.classList.add('wrong');
+
+            // Highlight correct answer
+            options.forEach(opt => {
+                if (opt.getAttribute('onclick').includes(', true)')) {
+                    opt.classList.add('correct');
+                }
+            });
+        }
+
+        // Store answer (true / false)
+        answers[questionNum] = isCorrect;
+
+        // Show buttons
+        document.getElementById('nextBtn').style.display = 'inline-block';
+
+        if (questionNum === 10) {
+            document.getElementById('submitBtn').style.display = 'inline-block';
+            document.getElementById('nextBtn').style.display = 'none';
+        }
+    }
+
+    function nextQuestion() {
+        if (answers[currentQuestion] === undefined) {
+            alert('Please select an answer before proceeding.');
+            return;
+        }
+
+        // Hide current
+        document.querySelector(`[data-question="${currentQuestion}"]`)
+            .classList.remove('active');
+
+        currentQuestion++;
+
+        // Show next
+        const nextQ = document.querySelector(`[data-question="${currentQuestion}"]`);
+        nextQ.classList.add('active');
+
+        // Re-enable clicking for next question
+        nextQ.querySelectorAll('.option').forEach(opt => {
+            opt.style.pointerEvents = 'auto';
+        });
+
+        document.getElementById('prevBtn').style.display = 'inline-block';
+        document.getElementById('nextBtn').style.display = 'none';
+
+        if (currentQuestion === 10) {
+            document.getElementById('submitBtn').style.display = 'inline-block';
+        } else {
+            document.getElementById('submitBtn').style.display = 'none';
+        }
+    }
+
+    function previousQuestion() {
+        document.querySelector(`[data-question="${currentQuestion}"]`)
+            .classList.remove('active');
+
+        currentQuestion--;
+
+        document.querySelector(`[data-question="${currentQuestion}"]`)
+            .classList.add('active');
+
+        if (currentQuestion === 1) {
+            document.getElementById('prevBtn').style.display = 'none';
+        }
+
+        document.getElementById('nextBtn').style.display = 'inline-block';
+        document.getElementById('submitBtn').style.display = 'none';
+    }
+
+    function submitQuiz() {
+        if (answers[10] === undefined) {
+            alert('Please answer all questions before submitting.');
+            return;
+        }
+
+        score = Object.values(answers).filter(a => a === true).length;
+
+        document.getElementById('quizContent').style.display = 'none';
+        document.querySelector('.quiz-nav').style.display = 'none';
+
+        document.getElementById('scoreDisplay').classList.add('show');
+        document.getElementById('scoreNumber').textContent = `${score}/10`;
+    }
+
+    function restartQuiz() {
+        currentQuestion = 1;
+        score = 0;
+        answers = {};
+
+        document.querySelectorAll('.option').forEach(opt => {
+            opt.classList.remove('selected', 'correct', 'wrong');
+            opt.style.pointerEvents = 'auto';
+        });
+
+        document.querySelectorAll('.question').forEach(q =>
+            q.classList.remove('active')
+        );
+
+        document.querySelector('[data-question="1"]').classList.add('active');
+
+        document.getElementById('prevBtn').style.display = 'none';
+        document.getElementById('nextBtn').style.display = 'none';
+        document.getElementById('submitBtn').style.display = 'none';
+
+        document.getElementById('scoreDisplay').classList.remove('show');
+        document.getElementById('quizContent').style.display = 'block';
+        document.querySelector('.quiz-nav').style.display = 'flex';
+    }
+</script>
+</body>
+
+</html>

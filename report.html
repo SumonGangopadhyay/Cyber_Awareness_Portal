@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Cyber Crime - Cyber Awareness Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">🔒 CyberSafe</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cybercrime.html">Cyber Crimes</a></li>
+                <li><a href="scam-demo.html">Scam Demo</a></li>
+                <li><a href="tips.html">Safety Tips</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="report.html" class="active">Report</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section style="padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <div class="alert-badge">🚨 Take Action</div>
+            <h1 class="section-title" style="margin-top: 1rem;">Report Cyber Crime</h1>
+            <p style="font-size: 1.2rem; color: rgba(234, 234, 234, 0.7); max-width: 800px; margin: 0 auto;">
+                If you've been a victim of cyber crime, report it immediately. Quick action can help prevent further
+                damage and catch the criminals.
+            </p>
+        </div>
+    </section>
+
+    <!-- Emergency Contacts -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Emergency Contacts</h2>
+            <div class="crime-grid">
+                <div class="crime-card" style="border-color: var(--warning);">
+                    <div class="crime-icon">📞</div>
+                    <h3 style="color: var(--warning);">National Helpline</h3>
+                    <div style="font-size: 3rem; font-weight: 800; margin: 1rem 0; color: var(--warning);">
+                        1930
+                    </div>
+                    <p>24/7 toll-free helpline for reporting cyber crimes. Available in multiple languages across India.
+                    </p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: rgba(234, 234, 234, 0.6);">
+                        Call immediately if you suspect fraud, scam, or cyber attack.
+                    </p>
+                </div>
+
+                <div class="crime-card" style="border-color: var(--secondary);">
+                    <div class="crime-icon">🌐</div>
+                    <h3 style="color: var(--secondary);">Online Portal</h3>
+                    <div style="margin: 1.5rem 0;">
+                        <a href="https://cybercrime.gov.in" target="_blank" class="btn btn-secondary"
+                            style="font-size: 1.1rem;">
+                            cybercrime.gov.in →
+                        </a>
+                    </div>
+                    <p>Official government portal to file complaints online. Report any cyber crime incident with
+                        evidence and details.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: rgba(234, 234, 234, 0.6);">
+                        Works 24/7 • File complaint from anywhere
+                    </p>
+                </div>
+
+                <div class="crime-card" style="border-color: var(--primary);">
+                    <div class="crime-icon">📧</div>
+                    <h3 style="color: var(--primary);">Email Support</h3>
+                    <div style="font-size: 1.3rem; margin: 1.5rem 0; color: var(--secondary); word-break: break-all;">
+                        complaints@cybercrime.gov.in
+                    </div>
+                    <p>Send detailed complaints with screenshots and evidence to this official email address.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: rgba(234, 234, 234, 0.6);">
+                        Include: Date, time, description, and evidence
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Report -->
+    <section style="background: rgba(10, 14, 39, 0.6); padding: 4rem 0;">
+        <div class="container">
+            <h2 class="section-title">How to File a Complaint</h2>
+            <div class="scam-demo">
+                <div style="display: grid; gap: 2rem;">
+                    <!-- Step 1 -->
+                    <div style="display: flex; gap: 2rem; align-items: start;">
+                        <div
+                            style="background: var(--gradient-danger); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; flex-shrink: 0;">
+                            1
+                        </div>
+                        <div>
+                            <h3
+                                style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary);">
+                                Visit the Portal
+                            </h3>
+                            <p>Go to <a href="https://cybercrime.gov.in" target="_blank"
+                                    style="color: var(--secondary);">cybercrime.gov.in</a> and click on "Report a Cyber
+                                Crime" or call 1930 for phone assistance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div style="display: flex; gap: 2rem; align-items: start;">
+                        <div
+                            style="background: var(--gradient-danger); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; flex-shrink: 0;">
+                            2
+                        </div>
+                        <div>
+                            <h3
+                                style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary);">
+                                Choose Crime Category
+                            </h3>
+                            <p>Select the type of cyber crime from options like: Financial Fraud, Social Media Crime,
+                                Hacking, Online Harassment, etc.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div style="display: flex; gap: 2rem; align-items: start;">
+                        <div
+                            style="background: var(--gradient-danger); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; flex-shrink: 0;">
+                            3
+                        </div>
+                        <div>
+                            <h3
+                                style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary);">
+                                Provide Details
+                            </h3>
+                            <p>Fill in comprehensive details including: date and time of incident, nature of crime,
+                                suspect information (if known), and financial loss amount.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div style="display: flex; gap: 2rem; align-items: start;">
+                        <div
+                            style="background: var(--gradient-danger); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; flex-shrink: 0;">
+                            4
+                        </div>
+                        <div>
+                            <h3
+                                style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary);">
+                                Upload Evidence
+                            </h3>
+                            <p>Attach screenshots, emails, messages, transaction receipts, or any other evidence that
+                                supports your complaint. More evidence = better investigation.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div style="display: flex; gap: 2rem; align-items: start;">
+                        <div
+                            style="background: var(--gradient-danger); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; flex-shrink: 0;">
+                            5
+                        </div>
+                        <div>
+                            <h3
+                                style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary);">
+                                Submit & Get Acknowledgment
+                            </h3>
+                            <p>After submission, you'll receive an acknowledgment number. Save this number to track your
+                                complaint status online.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Do Immediately -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Immediate Actions After Cyber Crime</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🛑</div>
+                    <div>
+                        <h4>Stop Further Damage</h4>
+                        <p>Immediately disconnect from internet if possible. Stop any ongoing transactions. Block the
+                            fraudulent party.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📸</div>
+                    <div>
+                        <h4>Collect Evidence</h4>
+                        <p>Take screenshots of messages, emails, transactions, and any communication with the fraudster.
+                            Don't delete anything.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🏦</div>
+                    <div>
+                        <h4>Inform Your Bank</h4>
+                        <p>Call your bank immediately if financial fraud occurred. Request to freeze accounts or block
+                            cards to prevent further loss.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔐</div>
+                    <div>
+                        <h4>Change Passwords</h4>
+                        <p>Change passwords for all affected accounts immediately. Enable two-factor authentication
+                            everywhere possible.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📞</div>
+                    <div>
+                        <h4>Call 1930</h4>
+                        <p>Report to cyber crime helpline within 24 hours. The sooner you report, the better the chances
+                            of recovery.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📝</div>
+                    <div>
+                        <h4>File FIR</h4>
+                        <p>Visit your local police station to file an FIR. Take your complaint acknowledgment from the
+                            cyber crime portal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information to Collect -->
+    <section style="background: rgba(10, 14, 39, 0.6); padding: 4rem 0;">
+        <div class="container">
+            <h2 class="section-title">Information to Collect Before Reporting</h2>
+            <div class="crime-grid">
+                <div class="crime-card">
+                    <div class="crime-icon">🕒</div>
+                    <h3>Date & Time Details</h3>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+                        <li>When did the incident occur?</li>
+                        <li>When did you discover it?</li>
+                        <li>Timeline of events</li>
+                    </ul>
+                </div>
+                <div class="crime-card">
+                    <div class="crime-icon">👤</div>
+                    <h3>Suspect Information</h3>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+                        <li>Phone numbers used</li>
+                        <li>Email addresses</li>
+                        <li>Social media profiles</li>
+                        <li>Website URLs</li>
+                        <li>UPI IDs or account numbers</li>
+                    </ul>
+                </div>
+                <div class="crime-card">
+                    <div class="crime-icon">💰</div>
+                    <h3>Financial Details</h3>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+                        <li>Amount lost</li>
+                        <li>Transaction IDs</li>
+                        <li>Bank account details</li>
+                        <li>Payment screenshots</li>
+                    </ul>
+                </div>
+                <div class="crime-card">
+                    <div class="crime-icon">📱</div>
+                    <h3>Communication Records</h3>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+                        <li>Call recordings (if any)</li>
+                        <li>SMS/WhatsApp messages</li>
+                        <li>Email exchanges</li>
+                        <li>Chat logs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Important Contacts -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Other Important Contacts</h2>
+            <div class="report-info">
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🏦</div>
+                        <div>
+                            <h4>Banking Fraud</h4>
+                            <p><strong>Banking Ombudsman:</strong> Contact your bank's fraud department immediately.
+                                Most banks have 24/7 helplines.</p>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">👮</div>
+                        <div>
+                            <h4>Local Police</h4>
+                            <p><strong>Dial: 100</strong><br>For serious crimes like extortion, blackmail, or threats,
+                                file an FIR at your nearest police station.</p>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">👩</div>
+                        <div>
+                            <h4>Women Helpline</h4>
+                            <p><strong>Dial: 1091</strong><br>For cyber harassment, stalking, or online abuse
+                                specifically targeting women.</p>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">👶</div>
+                        <div>
+                            <h4>Child Helpline</h4>
+                            <p><strong>Dial: 1098</strong><br>For issues related to child safety online, cyber bullying
+                                of minors, or child exploitation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prevention Reminder -->
+    <section style="background: rgba(10, 14, 39, 0.6); padding: 4rem 0; text-align: center;">
+        <div class="container">
+            <h2 class="section-title">Remember: Prevention is Better Than Cure</h2>
+            <p style="font-size: 1.2rem; margin: 2rem auto; max-width: 700px; color: rgba(234, 234, 234, 0.7);">
+                While it's important to know how to report cyber crimes, the best strategy is to prevent them in the
+                first place. Stay informed, stay vigilant, and follow cyber safety best practices.
+            </p>
+            <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <a href="tips.html" class="btn btn-primary">Learn Safety Tips</a>
+                <a href="quiz.html" class="btn btn-secondary">Test Your Awareness</a>
+                <a href="scam-demo.html" class="btn btn-secondary">Try Scam Simulator</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>🔒 Cyber Awareness Portal - Protecting Digital India</p>
+            <p style="margin-top: 0.5rem;">Emergency Helpline: <strong style="color: var(--warning);">1930</strong> |
+                Report Online: <a href="https://cybercrime.gov.in" target="_blank"
+                    style="color: var(--secondary);">cybercrime.gov.in</a></p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">This is an educational project. Stay vigilant, stay safe.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

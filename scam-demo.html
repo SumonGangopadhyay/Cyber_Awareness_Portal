@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scam Simulator - Cyber Awareness Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">🔒 CyberSafe</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cybercrime.html">Cyber Crimes</a></li>
+                <li><a href="scam-demo.html" class="active">Scam Demo</a></li>
+                <li><a href="tips.html">Safety Tips</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="report.html">Report</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section style="padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <div class="alert-badge">🎮 Interactive Learning</div>
+            <h1 class="section-title" style="margin-top: 1rem;">Scam Simulator</h1>
+            <p style="font-size: 1.2rem; color: rgba(234, 234, 234, 0.7); max-width: 800px; margin: 0 auto;">
+                Practice identifying scams in a safe environment. These are realistic examples of actual scam attempts.
+                Can you spot the red flags?
+            </p>
+        </div>
+    </section>
+
+    <!-- Scam Scenarios -->
+    <section>
+        <div class="container">
+            <!-- Scenario 1: Fake Bank SMS -->
+            <div class="scam-demo">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    📱 Scenario 1: Bank SMS Alert
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    You receive this message on your phone:
+                </p>
+                <div class="scam-message">
+                    <strong>From: HDFC-Bank</strong><br><br>
+                    Dear Customer, Your KYC details will be expired today. Your account will be blocked if not updated
+                    immediately. Click here to update: hd-fc-bank-kyc.com/update<br><br>
+                    Regards,<br>
+                    HDFC Bank Customer Service
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(1, 'click')">Click the Link</button>
+                    <button class="btn btn-secondary" onclick="showResult(1, 'ignore')">Ignore and Verify
+                        Independently</button>
+                </div>
+                <div id="result1" class="result"></div>
+            </div>
+
+            <!-- Scenario 2: Prize Winner Email -->
+            <div class="scam-demo" style="margin-top: 3rem;">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    📧 Scenario 2: You've Won!
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    This email lands in your inbox:
+                </p>
+                <div class="scam-message">
+                    <strong>Subject: CONGRATULATIONS!!! You Have Won ₹10,00,000</strong><br><br>
+                    Dear Lucky Winner,<br><br>
+                    Your email ID has been randomly selected in our International Email Lottery Draw. You have won
+                    ₹10,00,000 (Ten Lakhs Rupees Only)!!!<br><br>
+                    To claim your prize, please send the following details along with processing fee of ₹5,000:<br>
+                    - Full Name<br>
+                    - Bank Account Number<br>
+                    - PAN Card Copy<br><br>
+                    Contact: winner@internationallottery.xyz<br>
+                    Claim within 24 hours or prize will be forfeited!
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(2, 'respond')">Send My Details</button>
+                    <button class="btn btn-secondary" onclick="showResult(2, 'delete')">Delete and Report as
+                        Spam</button>
+                </div>
+                <div id="result2" class="result"></div>
+            </div>
+
+            <!-- Scenario 3: OTP Call -->
+            <div class="scam-demo" style="margin-top: 3rem;">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    ☎️ Scenario 3: Bank Verification Call
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    You receive a phone call:
+                </p>
+                <div class="scam-message">
+                    <strong>Caller:</strong> "Hello, I'm calling from State Bank of India security department. We've
+                    detected suspicious activity on your account. For your security, we need to verify your
+                    identity."<br><br>
+                    <strong>You:</strong> "What kind of suspicious activity?"<br><br>
+                    <strong>Caller:</strong> "Someone tried to make a large transaction. We've sent an OTP to your
+                    registered mobile number. Please share that OTP with me so I can block the unauthorized transaction
+                    immediately."<br><br>
+                    <em>You receive an OTP: 847392</em>
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(3, 'share')">Share the OTP</button>
+                    <button class="btn btn-secondary" onclick="showResult(3, 'hang')">Hang Up and Call Bank
+                        Directly</button>
+                </div>
+                <div id="result3" class="result"></div>
+            </div>
+
+            <!-- Scenario 4: WhatsApp Friend -->
+            <div class="scam-demo" style="margin-top: 3rem;">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    💬 Scenario 4: Friend in Need
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    You receive this WhatsApp message from what appears to be your friend's number:
+                </p>
+                <div class="scam-message">
+                    <strong>Friend (?):</strong> Hey! Emergency!! 😰<br><br>
+                    <strong>Friend (?):</strong> I'm in big trouble. My wallet got stolen and I need to pay hospital
+                    bill urgently. Can you send me ₹15,000 through UPI? I'll return tomorrow I promise 🙏<br><br>
+                    <strong>Friend (?):</strong> Please send to this number: 9876543210@paytm<br><br>
+                    <strong>Friend (?):</strong> Very urgent! Please help! 😢
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(4, 'send')">Send Money Immediately</button>
+                    <button class="btn btn-secondary" onclick="showResult(4, 'verify')">Call Friend to Verify</button>
+                </div>
+                <div id="result4" class="result"></div>
+            </div>
+
+            <!-- Scenario 5: Tech Support -->
+            <div class="scam-demo" style="margin-top: 3rem;">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    💻 Scenario 5: Computer Virus Alert
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    A popup appears on your computer screen:
+                </p>
+                <div class="scam-message" style="background: rgba(255, 46, 99, 0.1); border-left-color: var(--danger);">
+                    <strong style="color: var(--danger); font-size: 1.3rem;">⚠️ CRITICAL SECURITY ALERT
+                        ⚠️</strong><br><br>
+                    Your computer is infected with 5 viruses!<br>
+                    Your personal data and passwords are at risk!<br><br>
+                    <strong>Call Microsoft Support Immediately:</strong><br>
+                    1800-XXX-XXXX (Toll-Free)<br><br>
+                    Do not close this window or your data will be permanently damaged!<br><br>
+                    <em style="font-size: 0.9rem;">Error Code: 0x80070057 - CRITICAL_VIRUS_DETECTED</em>
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(5, 'call')">Call the Number</button>
+                    <button class="btn btn-secondary" onclick="showResult(5, 'close')">Close Browser and Scan with
+                        Antivirus</button>
+                </div>
+                <div id="result5" class="result"></div>
+            </div>
+
+            <!-- Scenario 6: QR Code Scam -->
+            <div class="scam-demo" style="margin-top: 3rem;">
+                <h3
+                    style="font-family: 'Syne', sans-serif; font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary);">
+                    📱 Scenario 6: UPI Refund
+                </h3>
+                <p style="margin-bottom: 2rem; color: rgba(234, 234, 234, 0.7);">
+                    You get a call about a recent online purchase:
+                </p>
+                <div class="scam-message">
+                    <strong>Caller:</strong> "Hello, this is Amazon customer service. Your recent order has been
+                    cancelled due to a technical error. We're processing your refund of ₹2,499."<br><br>
+                    <strong>Caller:</strong> "To receive your refund instantly, I'm sending a QR code to your WhatsApp.
+                    Please scan it in your UPI app."<br><br>
+                    <strong>Caller:</strong> "After scanning, you'll receive the refund in 5 minutes."<br><br>
+                    <em>You receive a QR code image on WhatsApp</em>
+                </div>
+                <p style="margin-top: 1.5rem; font-weight: 600;">What should you do?</p>
+                <div class="scam-actions">
+                    <button class="btn btn-primary" onclick="showResult(6, 'scan')">Scan the QR Code</button>
+                    <button class="btn btn-secondary" onclick="showResult(6, 'refuse')">Refuse and Check with Amazon
+                        Directly</button>
+                </div>
+                <div id="result6" class="result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section style="background: rgba(10, 14, 39, 0.6); padding: 4rem 0; margin-top: 3rem;">
+        <div class="container">
+            <h2 class="section-title">What Did You Learn?</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🔍</div>
+                    <div>
+                        <h4>Check URLs Carefully</h4>
+                        <p>Look for slight misspellings, extra hyphens, or unusual domains. Legitimate banks never use
+                            weird URLs.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⏰</div>
+                    <div>
+                        <h4>Urgency is a Red Flag</h4>
+                        <p>Scammers create panic with phrases like "immediately," "within 24 hours," "last chance." Take
+                            your time.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚫</div>
+                    <div>
+                        <h4>Never Share OTP</h4>
+                        <p>No legitimate organization will EVER ask for your OTP over phone, email, or message. Never!
+                        </p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📞</div>
+                    <div>
+                        <h4>Verify Independently</h4>
+                        <p>If someone claims to be from your bank, hang up and call the official number yourself.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">💰</div>
+                    <div>
+                        <h4>Money to Receive Money?</h4>
+                        <p>If you need to pay to receive a prize or refund, it's definitely a scam. Walk away.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🎯</div>
+                    <div>
+                        <h4>QR Codes Can Send Money</h4>
+                        <p>Scanning a QR code can authorize payments FROM your account. Never scan codes sent by
+                            strangers.</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="quiz.html" class="btn btn-primary">Test Your Knowledge</a>
+                <a href="tips.html" class="btn btn-secondary" style="margin-left: 1rem;">More Safety Tips</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>🔒 Cyber Awareness Portal - Protecting Digital India</p>
+            <p style="margin-top: 0.5rem;">Emergency Helpline: <strong style="color: var(--warning);">1930</strong> |
+                Report Online: <a href="https://cybercrime.gov.in" target="_blank"
+                    style="color: var(--secondary);">cybercrime.gov.in</a></p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">This is an educational project. Stay vigilant, stay safe.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        function showResult(scenario, action) {
+            const resultDiv = document.getElementById('result' + scenario);
+            resultDiv.classList.add('show');
+
+            const scenarios = {
+                1: {
+                    click: {
+                        type: 'danger',
+                        text: '❌ WRONG! This is a phishing scam. The URL "hd-fc-bank-kyc.com" is fake. Real banks never ask you to update KYC via SMS links. The correct approach: Visit the official website directly or call your bank\'s official number.'
+                    },
+                    ignore: {
+                        type: 'success',
+                        text: '✅ CORRECT! You avoided a phishing scam. The suspicious URL, urgent language, and SMS request to update KYC are all red flags. Always verify such messages by contacting your bank directly through official channels.'
+                    }
+                },
+                2: {
+                    respond: {
+                        type: 'danger',
+                        text: '❌ WRONG! This is a classic lottery scam. You never entered this lottery, and legitimate prizes don\'t require processing fees. By sending your bank details, you\'d risk identity theft and financial fraud.'
+                    },
+                    delete: {
+                        type: 'success',
+                        text: '✅ CORRECT! You identified a lottery scam. Key red flags: unsolicited prize, payment required to receive money, urgency tactics, and suspicious email domain. You can\'t win a lottery you never entered!'
+                    }
+                },
+                3: {
+                    share: {
+                        type: 'danger',
+                        text: '❌ WRONG! You just got scammed! By sharing your OTP, scammers can authorize transactions from your account. Banks NEVER ask for OTP. The OTP you received was probably for a transaction the scammer was trying to make.'
+                    },
+                    hang: {
+                        type: 'success',
+                        text: '✅ CORRECT! You avoided an OTP scam. No bank employee will ever ask for your OTP. By hanging up and calling the bank\'s official number, you verified independently. Remember: OTP = Your Digital Signature. Never share it!'
+                    }
+                },
+                4: {
+                    send: {
+                        type: 'danger',
+                        text: '❌ WRONG! This is a social engineering scam. Scammers hack accounts or clone numbers to impersonate friends. By sending money without verification, you\'d lose ₹15,000. Always verify through a phone call first.'
+                    },
+                    verify: {
+                        type: 'success',
+                        text: '✅ CORRECT! You spotted the warning signs: urgency, emotional manipulation, different payment number. By calling your friend directly, you\'d discover their account was hacked or this is a complete scam.'
+                    }
+                },
+                5: {
+                    call: {
+                        type: 'danger',
+                        text: '❌ WRONG! This is a tech support scam. The popup is fake, Microsoft doesn\'t call customers, and these scammers would ask for remote access to your computer or payment for fake "fixes," potentially installing real malware.'
+                    },
+                    close: {
+                        type: 'success',
+                        text: '✅ CORRECT! You identified a fake virus alert. Real antivirus software doesn\'t display popups with phone numbers. Microsoft never cold-calls customers. By closing the browser and running your actual antivirus, you stayed safe.'
+                    }
+                },
+                6: {
+                    scan: {
+                        type: 'danger',
+                        text: '❌ WRONG! This QR code scam is clever. The QR code would initiate a PAYMENT from your account, not to it. Scammers exploit people\'s confusion about how UPI works. You can\'t receive money by scanning codes!'
+                    },
+                    refuse: {
+                        type: 'success',
+                        text: '✅ CORRECT! You spotted the QR code scam. Refunds are processed automatically to your original payment method. You never need to scan QR codes to receive money - that\'s how you SEND money. Smart thinking!'
+                    }
+                }
+            };
+
+            const result = scenarios[scenario][action];
+            resultDiv.className = 'result show ' + result.type;
+            resultDiv.textContent = result.text;
+
+            // Scroll to result
+            resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+
+</html>
